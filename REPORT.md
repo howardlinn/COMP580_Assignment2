@@ -2,6 +2,7 @@
 
 **Datasets (8):** tickets, docs, citations, hosts, configs, code, revisions, threads (400 tasks).
 **Model:** gemini-3.5-flash-lite. **Code:** `assignment2/{minhash,policy,content}.py` (415 lines).
+**Repository:** <https://github.com/howardlinn/COMP580_Assignment2>
 
 **Summary.** Task reuse answered 156 of 400 tasks (the manifests list 160 duplicates) with no wrong
 answer and cut input tokens 51% (about 41 points of it from the reuse itself), tool calls 40% and time
